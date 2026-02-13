@@ -1,0 +1,18 @@
+{
+ "perfil": {
+    "nome": "kelvis",
+    "idade": 17
+ },"endereço": {
+    "rua": "Rua espanca betas ",
+    "bairro": "Bairro bits",
+    "cep": "676994-767",
+    "uf": "PR"
+ }, "escolaridade": {
+    "curso": "Ensino médio",
+    "ano": 3,
+    "escola": "Estadual otalipio Pereira De Andrade",
+    "conclusão": "2026"
+ }
+ 
+
+}
